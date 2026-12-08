@@ -7,7 +7,7 @@ from fastapi.middleware.cors import CORSMiddleware
 app=FastAPI()
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000","https://inventory-tracker-using-fastapi.vercel.app/"],
+    allow_origins=["http://localhost:3000","https://inventory-tracker-using-fastapi.vercel.app"],
     allow_methods=["*"],
     allow_headers=["*"],
     allow_credentials=True
