@@ -47,7 +47,7 @@ function App() {
   const fetchProducts = async () => {
     setLoading(true);
     try {
-      const res = await api.get("/all_products/");
+      const res = await api.get("/all_products");
       setProducts(res.data);
       setError("");
     } catch (err) {
@@ -61,7 +61,7 @@ function App() {
     const run = async () => {
       setLoading(true);
       try {
-        const res = await api.get("/all_products/");
+        const res = await api.get("/all_products");
         setProducts(res.data);
         setError("");
       } catch (err) {
@@ -144,7 +144,7 @@ function App() {
         });
         setMessage("Product updated successfully");
       } else {
-        await api.post("/product/", {
+        await api.post("/product", {
           ...form,
           id: Number(form.id),
           price: Number(form.price),
