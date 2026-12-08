@@ -10,6 +10,7 @@ app.add_middleware(
     allow_origins=["http://localhost:3000","https://inventory-tracker-using-fastapi.vercel.app/"],
     allow_methods=["*"],
     allow_headers=["*"]
+    allow_credentials=True
 )
 database_models.base.metadata.create_all(bind=engine)
 def get_db():
