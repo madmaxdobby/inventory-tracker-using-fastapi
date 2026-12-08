@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+fastapi/
+.env
+
+# React
+node_modules/
+build/
+dist/
+
+# IDE
+.vscode/
