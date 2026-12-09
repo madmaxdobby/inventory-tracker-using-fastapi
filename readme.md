@@ -281,7 +281,7 @@ This project was developed to gain practical experience with:
 
 **YOUR NAME**
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/madmaxdobby/inventory-tracker-using-fastapi
 
 ---
 
